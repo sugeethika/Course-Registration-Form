@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=h1, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form action="">
+      <fieldset>
+        <legend>Personal details</legend>
+        <table>
+          <tr>
+            <td><label for="fname">First Name</label></td>
+            <td>
+              <input
+                type="text"
+                placeholder="Ex:Sugeethika"
+                name="fname"
+                id="fname"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Sname">Surname</label></td>
+            <td>
+              <input type="text" placeholder="Ex:K" name="Sname" id="Sname" />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mh">MobileNumber</label></td>
+            <td>
+              <input
+                type="tel"
+                placeholder="Ex:+91 1234567890"
+                name="mh"
+                id="mh"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mail">Email</label></td>
+            <td>
+              <input
+                type="email"
+                placeholder="Ex:abc@gmail.com"
+                name="mail"
+                id="mail"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pass">Password</label></td>
+            <td>
+              <input
+                type="password"
+                placeholder="min 5 characters"
+                name="pass"
+                id="pass"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="confirm">Confirm Password</label></td>
+            <td>
+              <input
+                type="password"
+                name=""
+                id=""
+                placeholder="min 5 characters"
+                name="confirm"
+                itemid="confirm"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" name="dob" id="dob" /></td>
+          </tr>
+          <tr>
+            <td><label for="age">Age</label></td>
+            <td>
+              <input type="number" name="age" id="age" min="18" max="45" />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="gen">Gender</label></td>
+            <td>
+              <input type="radio" name="gen" id="gen" value="MALE" />
+              <label for="">MALE</label>
+              <input type="radio" name="gen" id="gen" value="FEMALE" />
+              <label for="">FEMALE</label>
+              <input type="radio" name="gen" id="gen" value="OTHERS" />
+              <label for="">OTHERS</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="selection">Select Country</label></td>
+            <td>
+              <select name="selection" id="selection">
+                <option value="INDIA">INDIA</option>
+                <option value="usa">USA</option>
+                <option value="japan">JAPAN</option>
+              </select>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pic">Upload Picture</label></td>
+            <td><input type="file" name="pic" id="pic" /></td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <tr>
+            <td><label for="course">Select Course</label></td>
+            <td>
+              <select name="course" id="course">
+                <option value="py">Python Full Stack</option>
+                <option value="jy">Java Full Stack</option>
+                <option value="dy">Data Analyst</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mode">Delivery Mode</label></td>
+            <td>
+              <input type="checkbox" name="mode" id="mode" value="ONLINE" />
+              <label for="">ONLINE</label>
+              <input type="checkbox" name="mode" id="mode" value="OFFLINE" />
+              <label for="">OFFLINE</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="feedback">Comments</label></td>
+            <td>
+              <textarea
+                name="feedback"
+                id="feedback"
+                rows="4"
+                cols="40"
+                placeholder="Enter any additional comments..."
+              ></textarea>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <input type="submit" name="" id="" />
+    </form>
+  </body>
+</html>
